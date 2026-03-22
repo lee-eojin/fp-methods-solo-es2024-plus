@@ -1,0 +1,32 @@
+{
+  "name": "fp-methods-solo-es2024-plus",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "ES2024 이후 최신 메서드(Set, Iterator Helpers)와 배열 고차함수를 학습하고 직접 구현해보는 저장소",
+  "scripts": {
+    "test": "jest --no-cache",
+    "test:array": "jest --no-cache array/",
+    "test:set": "jest --no-cache set/",
+    "test:iterator": "jest --no-cache iterator/"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "babel-jest": "^30.2.0",
+    "jest": "^30.2.0"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.js$": "babel-jest"
+    }
+  },
+  "babel": {
+    "presets": [
+      "@babel/preset-env"
+    ]
+  },
+  "engines": {
+    "node": ">=20.17.0"
+  }
+}
