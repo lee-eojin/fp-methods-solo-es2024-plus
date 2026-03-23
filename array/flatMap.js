@@ -21,5 +21,11 @@
 //    const words = sentences.flatMap(s => s.split(' '));
 
 export const myFlatMap = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 결과를 담을 빈 배열을 만든다
+  // 2. for문으로 array를 순회한다
+  // 3. 각 요소마다 callback을 호출한다 (인자: 현재 요소, 인덱스, 원본 배열)
+  // 4. callback의 반환값이 배열이면 → 그 배열의 각 요소를 결과 배열에 넣는다 (1단계 평탄화)
+  //    배열이 아니면 → 그 값 자체를 결과 배열에 넣는다
+  // 5. 결과 배열을 return한다
 };

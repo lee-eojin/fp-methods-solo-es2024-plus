@@ -15,5 +15,9 @@
 //    const page3 = items.values().drop(20).take(10);
 
 export const myDrop = function* (iterator, count) {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 카운터 변수를 0으로 시작한다
+  // 2. for...of로 iterator를 순회한다
+  // 3. 카운터가 count 미만이면 → 건너뛴다 (yield하지 않고 카운터만 증가)
+  // 4. 카운터가 count 이상이면 → yield한다 (내보낸다)
 };

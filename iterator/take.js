@@ -20,5 +20,10 @@
 //    fibonacci().take(10).toArray();
 
 export const myTake = function* (iterator, count) {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // function*은 제너레이터 함수다. yield로 값을 하나씩 내보낸다.
+  // 1. 카운터 변수를 0으로 시작한다
+  // 2. for...of로 iterator를 순회한다
+  // 3. 각 요소를 yield한다 (내보낸다)
+  // 4. 카운터를 1 증가시키고, count에 도달하면 return한다 (순회 중단)
 };

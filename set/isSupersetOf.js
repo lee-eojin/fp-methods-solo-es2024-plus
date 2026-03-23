@@ -15,5 +15,9 @@
 //    const canFulfill = inventory.isSupersetOf(orderItems);
 
 export const myIsSupersetOf = (setA, setB) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // isSubsetOf의 반대 방향이다:
+  // 1. setB의 각 요소를 순회한다 (A가 아니라 B를 순회!)
+  // 2. 하나라도 setA에 없으면 → 즉시 false를 return한다
+  // 3. 전부 setA에 있으면 → true를 return한다
 };

@@ -14,5 +14,8 @@
 //    const isComplete = requiredFields.isSubsetOf(submittedFields);
 
 export const myIsSubsetOf = (setA, setB) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. setA의 각 요소를 순회한다
+  // 2. 하나라도 setB에 없으면 → 즉시 false를 return한다
+  // 3. 전부 setB에 있으면 → true를 return한다
 };

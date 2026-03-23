@@ -14,5 +14,15 @@
 //    const diffs = configV1Keys.symmetricDifference(configV2Keys);
 
 export const mySymmetricDifference = (setA, setB) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 이미 구현한 메서드를 활용할 수 있다:
+  // 1. A에만 있는 것 = difference(A, B)
+  // 2. B에만 있는 것 = difference(B, A)
+  // 3. 둘을 합치면 = union(A에만 있는 것, B에만 있는 것)
+  //
+  // 또는 직접 구현:
+  // 1. 결과를 담을 새 Set을 만든다
+  // 2. setA를 순회 → setB에 없는 요소를 결과에 추가
+  // 3. setB를 순회 → setA에 없는 요소를 결과에 추가
+  // 4. 결과 Set을 return한다
 };

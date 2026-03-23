@@ -14,5 +14,9 @@
 //    const remaining = allTasks.difference(completedTasks);
 
 export const myDifference = (setA, setB) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 결과를 담을 새 Set을 만든다
+  // 2. setA의 각 요소를 순회한다
+  // 3. 해당 요소가 setB에 없으면 (!setB.has()) → 결과 Set에 추가한다
+  // 4. 결과 Set을 return한다
 };

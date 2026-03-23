@@ -17,5 +17,11 @@
 //    words.values().take(5).reduce((s, w) => s + ' ' + w);
 
 export const myIterReduce = (iterator, callback, initialValue) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // Array.reduce와 같은 로직이지만, for...of로 이터레이터를 순회한다:
+  // 1. 누적값 변수를 initialValue로 시작한다
+  //    - initialValue가 없으면 → iterator의 첫 번째 값을 꺼내서 초기값으로 사용
+  // 2. for...of로 iterator를 순회한다
+  // 3. 각 요소마다 callback(누적값, 현재 요소)를 호출하고 결과로 누적값을 업데이트
+  // 4. 최종 누적값을 return한다
 };

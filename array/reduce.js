@@ -24,5 +24,12 @@
 //    const result = fns.reduce((val, fn) => fn(val), initialInput);
 
 export const myReduce = (array, callback, initialValue) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 누적값(accumulator) 변수를 만든다
+  //    - initialValue가 있으면 → 그걸 초기값으로, 인덱스 0부터 순회
+  //    - initialValue가 없으면 → array[0]을 초기값으로, 인덱스 1부터 순회
+  // 2. for문으로 array를 순회한다
+  // 3. 각 요소마다 callback(누적값, 현재 요소, 현재 인덱스, 원본 배열)을 호출한다
+  // 4. callback의 반환값으로 누적값을 업데이트한다
+  // 5. 순회가 끝나면 최종 누적값을 return한다
 };

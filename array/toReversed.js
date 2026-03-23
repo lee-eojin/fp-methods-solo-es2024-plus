@@ -15,5 +15,8 @@
 //    const display = history.toReversed();
 
 export const myToReversed = (array) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 원본 배열의 복사본을 만든다
+  // 2. 복사본에 reverse()를 호출한다
+  // 3. 뒤집힌 복사본을 return한다
 };

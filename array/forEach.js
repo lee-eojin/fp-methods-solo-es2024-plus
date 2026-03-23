@@ -20,5 +20,9 @@
 //    items.forEach(item => cache.set(item.id, item));
 
 export const myForEach = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for문으로 array를 처음부터 끝까지 순회한다
+  // 2. 각 요소마다 callback을 호출한다
+  //    - callback에는 3개의 인자를 넘겨야 한다: (현재 요소, 현재 인덱스, 원본 배열)
+  // 3. 아무것도 return하지 않는다 (반환값은 undefined)
 };

@@ -22,5 +22,11 @@
 //    Object.groupBy(students, s => s.score >= 90 ? 'A' : s.score >= 80 ? 'B' : 'C');
 
 export const myGroupBy = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 결과를 담을 빈 객체를 만든다
+  // 2. for문으로 array를 순회한다
+  // 3. 각 요소마다 callback을 호출해서 그룹 키를 얻는다
+  // 4. 해당 키가 결과 객체에 없으면 → 빈 배열로 초기화한다
+  // 5. 해당 키의 배열에 현재 요소를 추가한다
+  // 6. 결과 객체를 return한다
 };

@@ -15,5 +15,8 @@
 //    elements.values().forEach(el => container.appendChild(el));
 
 export const myIterForEach = (iterator, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for...of로 iterator를 순회한다
+  // 2. 각 요소에 callback을 호출한다
+  // 3. 아무것도 return하지 않는다
 };

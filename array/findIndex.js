@@ -18,5 +18,9 @@
 //    const prevStep = steps[errorIdx - 1];
 
 export const myFindIndex = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for문으로 array를 순회한다
+  // 2. 각 요소마다 callback을 호출한다 (인자: 현재 요소, 인덱스, 원본 배열)
+  // 3. callback이 true를 반환하면 → 현재 인덱스(i)를 즉시 return한다
+  // 4. 끝까지 못 찾으면 → -1을 return한다
 };

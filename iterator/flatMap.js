@@ -15,5 +15,9 @@
 //    lines.values().flatMap(line => line.split(' ').values());
 
 export const myIterFlatMap = function* (iterator, callback) {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for...of로 iterator를 순회한다
+  // 2. 각 요소에 callback을 호출한다 (callback은 배열이나 이터레이터를 반환)
+  // 3. callback의 반환값을 다시 for...of로 순회하면서 각 값을 yield한다
+  //    (yield*를 쓰면 이터러블의 각 요소를 자동으로 하나씩 yield해준다)
 };

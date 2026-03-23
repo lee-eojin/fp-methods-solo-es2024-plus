@@ -13,5 +13,9 @@
 //    const first = items.values().map(transform).find(isMatch);
 
 export const myIterFind = (iterator, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for...of로 iterator를 순회한다
+  // 2. 각 요소에 callback을 호출한다
+  // 3. callback이 true를 반환하면 → 해당 요소를 즉시 return한다
+  // 4. 끝까지 못 찾으면 → undefined를 return한다
 };

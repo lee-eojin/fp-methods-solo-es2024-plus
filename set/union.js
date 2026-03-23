@@ -14,5 +14,8 @@
 //    const allPermissions = adminPerms.union(editorPerms);
 
 export const myUnion = (setA, setB) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. setA의 모든 요소를 담은 새 Set을 만든다
+  // 2. setB의 각 요소를 새 Set에 추가한다 (중복은 Set이 알아서 무시)
+  // 3. 새 Set을 return한다
 };

@@ -20,5 +20,9 @@
 //    const isDuplicate = existingItems.some(item => item.name === newName);
 
 export const mySome = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for문으로 array를 순회한다
+  // 2. 각 요소마다 callback을 호출한다 (인자: 현재 요소, 인덱스, 원본 배열)
+  // 3. callback이 true를 반환하면 → 즉시 true를 return한다 (하나 찾으면 끝)
+  // 4. 끝까지 true가 없으면 → false를 return한다
 };

@@ -21,5 +21,9 @@
 //    const theme = settings.find(s => s.key === 'theme');
 
 export const myFind = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for문으로 array를 순회한다
+  // 2. 각 요소마다 callback을 호출한다 (인자: 현재 요소, 인덱스, 원본 배열)
+  // 3. callback이 true를 반환하면 → 해당 요소를 즉시 return한다 (순회 중단)
+  // 4. 끝까지 못 찾으면 → undefined를 return한다 (아무것도 return하지 않으면 자동으로 undefined)
 };

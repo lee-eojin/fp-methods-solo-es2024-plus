@@ -18,5 +18,8 @@
 //    const updated = list.toSpliced(targetIndex, 1, newItem);
 
 export const myToSpliced = (array, start, deleteCount, ...items) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 원본 배열의 복사본을 만든다
+  // 2. 복사본에 splice(start, deleteCount, ...items)를 호출한다
+  // 3. 복사본을 return한다 (splice의 반환값이 아니라, 변경된 복사본을 반환해야 한다)
 };

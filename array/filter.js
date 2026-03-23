@@ -20,5 +20,11 @@
 //    const menus = allMenus.filter(m => m.roles.includes(currentRole));
 
 export const myFilter = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 결과를 담을 빈 배열을 만든다
+  // 2. for문으로 array를 순회한다
+  // 3. 각 요소마다 callback을 호출한다 (인자: 현재 요소, 인덱스, 원본 배열)
+  // 4. callback이 true를 반환하면 → 결과 배열에 해당 요소를 넣는다
+  //    callback이 false를 반환하면 → 넣지 않는다
+  // 5. 결과 배열을 return한다
 };

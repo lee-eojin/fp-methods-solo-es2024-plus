@@ -20,5 +20,10 @@
 //    const numbers = ['1', '2', '3'].map(Number);
 
 export const myMap = (array, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 결과를 담을 빈 배열을 만든다
+  // 2. for문으로 array를 순회한다
+  // 3. 각 요소마다 callback을 호출하고, 그 반환값을 결과 배열에 넣는다
+  //    - callback에는 (현재 요소, 현재 인덱스, 원본 배열)을 넘긴다
+  // 4. 결과 배열을 return한다
 };

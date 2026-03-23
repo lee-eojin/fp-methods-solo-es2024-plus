@@ -16,5 +16,13 @@
 //    const arr = mySet.values().toArray();
 
 export const myToArray = (iterator) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 가장 간단한 방법: 스프레드 문법으로 배열에 담기
+  //   return [...iterator];
+  //
+  // 또는 직접 구현:
+  // 1. 빈 배열을 만든다
+  // 2. for...of로 iterator를 순회한다
+  // 3. 각 요소를 배열에 push한다
+  // 4. 배열을 return한다
 };

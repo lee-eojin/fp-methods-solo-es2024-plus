@@ -16,5 +16,9 @@
 //    iter.filter(isValid).map(transform).toArray();
 
 export const myIterFilter = function* (iterator, callback) {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for...of로 iterator를 순회한다
+  // 2. 각 요소에 callback을 호출한다
+  // 3. callback이 true를 반환하면 → yield한다 (내보낸다)
+  //    callback이 false를 반환하면 → 건너뛴다 (yield하지 않는다)
 };

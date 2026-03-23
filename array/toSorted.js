@@ -17,5 +17,9 @@
 //    const ranked = players.toSorted((a, b) => b.score - a.score);
 
 export const myToSorted = (array, compareFn) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 원본 배열의 복사본을 만든다 (예: [...array] 또는 array.slice())
+  // 2. 복사본에 sort(compareFn)을 호출한다
+  // 3. 정렬된 복사본을 return한다
+  // 핵심: 원본을 건드리지 않는 것이 포인트
 };

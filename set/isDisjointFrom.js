@@ -14,5 +14,9 @@
 //    const separated = adminPerms.isDisjointFrom(guestPerms);
 
 export const myIsDisjointFrom = (setA, setB) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // some의 반대 느낌이다:
+  // 1. setA의 각 요소를 순회한다
+  // 2. 하나라도 setB에 있으면 → 즉시 false를 return한다 (겹치는 게 있으니까)
+  // 3. 끝까지 겹치는 게 없으면 → true를 return한다
 };

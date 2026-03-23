@@ -16,5 +16,9 @@
 //    const updated = scores.with(playerIndex, newScore);
 
 export const myWith = (array, index, value) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. 원본 배열의 복사본을 만든다
+  // 2. 음수 인덱스를 처리한다 (음수면 array.length + index로 변환)
+  // 3. 복사본의 해당 인덱스를 value로 교체한다
+  // 4. 복사본을 return한다
 };

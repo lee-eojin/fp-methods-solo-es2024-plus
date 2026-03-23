@@ -12,5 +12,9 @@
 //    const allValid = records.values().every(r => r.isValid());
 
 export const myIterEvery = (iterator, callback) => {
-  // TODO: 직접 구현해보세요
+  // [구현 가이드]
+  // 1. for...of로 iterator를 순회한다
+  // 2. 각 요소에 callback을 호출한다
+  // 3. callback이 false를 반환하면 → 즉시 false를 return한다
+  // 4. 끝까지 false가 없으면 → true를 return한다
 };
